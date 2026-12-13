@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Komal Amrutkar — Résumé</title>
+<style>
+  @page { size: Letter; margin: 0.5in 0.55in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.38;
+    color: #1f2430;
+  }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; padding-bottom: 7pt; border-bottom: 1px solid #c9cfdb; }
+  h1 { font-size: 21pt; letter-spacing: 1.5pt; color: #1e3a6e; font-weight: 700; }
+  .contact { margin-top: 3pt; color: #4b5263; font-size: 9pt; }
+  .contact span + span::before { content: "|"; margin: 0 7pt; color: #a0a7b6; }
+  h2 {
+    margin-top: 11pt; margin-bottom: 4pt; padding-bottom: 2pt;
+    font-size: 11pt; letter-spacing: 0.8pt; color: #1e3a6e;
+    border-bottom: 1.5px solid #1e3a6e; text-transform: uppercase;
+  }
+  .skills p { margin-bottom: 2pt; }
+  .skills b { color: #1f2430; }
+  .job { margin-top: 6pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-title { font-weight: 700; color: #1e3a6e; font-size: 10.2pt; }
+  .dates { font-style: italic; color: #4b5263; white-space: nowrap; }
+  .project { font-style: italic; color: #4b5263; margin-top: 1pt; }
+  ul { margin: 2pt 0 0 14pt; }
+  li { margin-bottom: 1.5pt; }
+  .edu p { margin-bottom: 2pt; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>KOMAL AMRUTKAR</h1>
+    <p class="contact">
+      <span>komalamrutkar@gmail.com</span>
+      <span>+1 732 318 8864</span>
+      <span>New Jersey</span>
+      <span>linkedin.com/in/komal-amrutkar-b22a0a74</span>
+    </p>
+  </header>
+
+  <h2>Summary</h2>
+  <p>
+    Frontend Engineer with 7+ years of experience across fintech, Open Banking, wealth-management and enterprise SaaS
+    platforms. Skilled in reusable component architecture, high-volume data UIs, secure auth integrations, and automated
+    testing/CI-CD in Agile teams.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Languages &amp; Frameworks:</b> JavaScript (ES6+) | TypeScript | React | Next.js | Node.js | Express | Redux/Redux-Saga | React Query</p>
+    <p><b>Frontend:</b> HTML5 | CSS3 | Tailwind CSS | Bootstrap | MUI | AG Grid | Broadridge | Responsive &amp; Accessible (WCAG/ADA) UI</p>
+    <p><b>Testing &amp; Tooling:</b> Playwright | Jest | ESLint | Webpack | Vite | Git | GitHub Actions | Jenkins (CI/CD)</p>
+    <p><b>APIs &amp; Security:</b> REST APIs | OAuth 2.0 (PKCE) | OpenID Connect | SSO Integrations</p>
+    <p><b>Other:</b> NetSuite SPA Application Development | Elasticsearch | Kibana | Data Visualization &amp; Dashboarding | Agile/Scrum</p>
+  </div>
+
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">UI/UX Engineer at Ninth Wave, Inc. (Open Finance / Banking Platform)</span>
+      <span class="dates">Jan 2025 to Present</span>
+    </div>
+    <ul>
+      <li>Build and maintain customer-facing React, TypeScript, and Node.js applications powering Open Finance and Open Banking data-sharing platforms used by financial institutions.</li>
+      <li>Architect a reusable, widget-based component system embedded across multiple bank and credit-union portals, reducing duplicate UI code and accelerating client onboarding.</li>
+      <li>Gather and evaluate UI/UX requirements with product managers and engineers; create wireframes, mockups, and interface design files, and propose design approaches for peer review.</li>
+      <li>Implement OAuth 2.0 PKCE, OpenID Connect, and SSO flows to secure financial data connectivity between institutions and end users.</li>
+      <li>Develop reporting dashboards and complex, high-volume data grids with AG Grid; build REST API integrations using Redux, React Query, Jotai, and Axios for efficient state management.</li>
+      <li>Currently developing a NetSuite SPA application, extending platform capabilities into the NetSuite ecosystem.</li>
+      <li>Own CI/CD pipelines (Jenkins, GitHub Actions) and Playwright end-to-end test suites; support client onboarding, UAT, and WCAG/ADA accessibility compliance; participate in design, code, and product reviews.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Software Developer at Veracity Software Inc. (Client: UBS)</span>
+      <span class="dates">Oct 2022 to Dec 2024</span>
+    </div>
+    <p class="project">Project: Advisory Portfolio Management, a scalable portfolio construction and financial oversight platform for advisory clients</p>
+    <ul>
+      <li>Built functional React components with TypeScript and Broadridge components to support customized investment-advisory workflows.</li>
+      <li>Engineered complex, high-volume data structures using AG Grid's enterprise features for portfolio and holdings visualization.</li>
+      <li>Implemented advanced Redux middleware (redux-saga, redux-persist, redux-state-sync) to manage cross-tab and asynchronous application state.</li>
+      <li>Designed Elasticsearch schemas and implemented data aggregation, bulk document indexing, and search APIs; wrote technical design documentation.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Software Development Intern at Populus Media, Inc.</span>
+      <span class="dates">May 2022 to Aug 2022</span>
+    </div>
+    <p class="project">Project: Platform One, a healthcare audience targeting platform using virtual care visits and first-party data</p>
+    <ul>
+      <li>Built a ReactJS, Next.js, and TypeScript application end-to-end for a Keyword Analytics solution, contributing across all SDLC phases.</li>
+      <li>Designed an Elasticsearch schema and a healthcare taxonomy database; managed data aggregation, search, and bulk-indexing functionality.</li>
+      <li>Created REST APIs for keyword CRUD operations and built custom Kibana widgets integrated into an internal web application platform.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Associate Technical Support Analyst II at BMC Software, India</span>
+      <span class="dates">Dec 2017 to Oct 2019</span>
+    </div>
+    <p class="project">Project: BMC Remedy / Service Request Management, an ITSM ticketing and service-catalog automation suite</p>
+    <ul>
+      <li>Owned end-to-end debugging and root-cause analysis of complex application issues in BMC Remedy SRM and MyIT.</li>
+      <li>Redesigned and customized UI forms and views within the Remedy console to simplify ticket workflows, improving usability and reducing agent resolution time.</li>
+      <li>Analyzed workflows and recommended customizations to meet customer business requirements; managed user permissions, roles, and access controls.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Software Developer Intern at Nityo Infotech (Client: BMC Software), India</span>
+      <span class="dates">Sept 2016 to Dec 2017</span>
+    </div>
+    <ul>
+      <li>Troubleshot and fixed frontend issues in BMC Remedy SRM and MyIT, including forms, service catalog items, and user interface behavior.</li>
+      <li>Contributed to BMC Service Request Management, helping define and automate fulfillment for published service-catalog items.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu">
+    <p><span><b>Master's in Information Systems Technology (Internet &amp; Web Page Design)</b>, Wilmington University, Delaware</span><span>Aug 2022</span></p>
+    <p><span><b>Bachelor of Engineering in Information Technology</b>, Pune University, India</span><span>May 2015</span></p>
+  </div>
+</body>
+</html>
